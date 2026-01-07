@@ -1,0 +1,123 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 20px;
+}
+
+/* Table basic style */
+.item-table {
+    border-collapse: collapse;
+    text-align: left;
+    width: 100%;
+    max-width: 980px;
+    margin: 0.5rem auto;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.item-table th,
+.item-table td {
+    border-bottom: 1px solid #e0e0e0;
+    padding: 8px 10px;
+    vertical-align: middle;
+    font-size: 0.95rem;
+}
+
+/* Header */
+#h1 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-align: left;
+    margin: 0.5rem auto;
+    max-width: 980px;
+}
+
+/* Layout container for table area */
+#data-area {
+    max-width: 980px;
+    margin: 0.5rem auto 1rem;
+    padding: 0 10px;
+}
+
+/* Column widths (keep ids as required) */
+#col-item-id {
+    width: 6%;
+}
+
+#col-item-name {
+    width: 40%;
+}
+
+#col-item-category {
+    width: 18%;
+}
+
+#col-item-price {
+    width: 16%;
+}
+
+#col-item-action {
+    width: 20%;
+    text-align: center;
+}
+
+/* Inputs and selects */
+.item-table input[type="text"],
+.item-table input[type="number"],
+.item-table select {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #cfcfcf;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 0.95rem;
+}
+
+/* Add button */
+.item-table button {
+    padding: 6px 12px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+/* Icon sizing and alignment */
+.item-table img {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Row hover */
+.item-table tbody tr:hover {
+    background: #fbfbfb;
+}
+
+/* Error message area */
+#error-message {
+    max-width: 980px;
+    margin: 0.5rem auto;
+    text-align: left;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+    #h1 {
+        font-size: 1.1rem;
+    }
+
+    .item-table th,
+    .item-table td {
+        font-size: 0.9rem;
+        padding: 6px;
+    }
+
+    #col-item-name {
+        width: 45%;
+    }
+
+    #col-item-action {
+        width: 18%;
+    }
+}
